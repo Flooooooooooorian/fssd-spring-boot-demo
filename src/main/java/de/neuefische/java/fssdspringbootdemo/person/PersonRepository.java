@@ -1,4 +1,4 @@
-package de.neuefische.java.fssdspringbootdemo.hello;
+package de.neuefische.java.fssdspringbootdemo.person;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;

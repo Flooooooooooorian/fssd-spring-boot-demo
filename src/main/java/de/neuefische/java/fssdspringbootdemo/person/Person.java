@@ -1,4 +1,4 @@
-package de.neuefische.java.fssdspringbootdemo.hello;
+package de.neuefische.java.fssdspringbootdemo.person;
 
 import jakarta.persistence.*;
 import lombok.*;

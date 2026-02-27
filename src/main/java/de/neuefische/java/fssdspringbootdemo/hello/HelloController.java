@@ -1,5 +1,6 @@
 package de.neuefische.java.fssdspringbootdemo.hello;
 
+import de.neuefische.java.fssdspringbootdemo.person.Person;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;

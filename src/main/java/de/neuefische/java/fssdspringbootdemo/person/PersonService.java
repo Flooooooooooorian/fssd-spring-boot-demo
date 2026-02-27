@@ -1,11 +1,10 @@
-package de.neuefische.java.fssdspringbootdemo.hello;
+package de.neuefische.java.fssdspringbootdemo.person;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import org.springframework.web.bind.annotation.RequestBody;
 
-import java.util.ArrayList;
 import java.util.List;
+import java.util.NoSuchElementException;
 
 @Service
 @RequiredArgsConstructor
@@ -20,5 +19,11 @@ public class PersonService {
     public Person createPerson(PersonCreationDto personDto) {
         Person personToSave = new Person(null, personDto.name());
         return personRepository.save(personToSave);
+    }
+
+    public Person findById(String id) {
+//        boolean b = personRepository.existsById(id);
+        return personRepository.findById(id)
+                .orElseThrow(() -> new NoSuchElementException("Person mit id: " + id + " nicht gefunden!"));
     }
 }
